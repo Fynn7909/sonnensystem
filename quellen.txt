@@ -1,0 +1,101 @@
+Quellen
+
+Solar System Scope, https://www.solarsystemscope.com/textures/ (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/)
+Sonne, Merkur, Venus, Erde (Tag, Nacht, Wolken, Relief, Meer), Mond, Mars, Jupiter, Saturn, Saturnringe, Uranus, Neptun, Milchstraße.
+Änderungen: teilweise verkleinert, Wolken und Meer in eine Datei zusammengelegt.
+
+USGS Astrogeology Science Center, https://planetarymaps.usgs.gov (gemeinfrei, Aufnahmen: NASA/JPL, New Horizons, Voyager, Galileo, Cassini, Viking, Dawn; Karten von Ceres und Mimas: DLR)
+Pluto, Charon, Ceres, Mimas, Tethys, Dione, Phobos, Deimos, Io, Europa, Ganymed, Kallisto, Enceladus, Rhea, Titan, Iapetus, Triton.
+Änderungen: Gebiete, die nie fotografiert wurden, sind künstlich aufgefüllt. Farben sind teilweise nachträglich eingefärbt.
+
+Titania und Oberon
+Die Oberflächen sind erfunden (berechnete Krater), weil keine vollständigen Karten existieren.
+
+Farbe von Neptun nach Irwin et al. 2024, Venus im sichtbaren Licht abgeschwächt. Der Dunkle Fleck auf Neptun ist entfernt, er ist seit 1994 verschwunden.
+Mars ist weniger knallig eingefärbt als in der Vorlage.
+
+Sternschnuppen, Meteoriten, Funkeln und Leuchten sind reine Dekoration.
+
+STERNE
+Gaia DR3 und Gaia Catalogue of Nearby Stars, ESA/Gaia/DPAC (CC BY-SA 3.0 IGO, https://creativecommons.org/licenses/by-sa/3.0/igo/).
+HYG-Datenbank v4 von David Nash (CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/).
+Die daraus zusammengestellte Datei cosmos/stars.bin steht ebenfalls unter CC BY-SA 4.0. Änderungen: ausgewählt, zusammengeführt, umgerechnet.
+Hipparcos-2 (van Leeuwen 2007), offene Sternhaufen (Hunt & Reffert 2024), Kugelsternhaufen (Baumgardt & Vasiliev 2021).
+Radien und Temperaturen der benannten Sterne sind Literaturwerte, bei einigen geschätzt. Die Oberflächen der Sterne sind berechnet, fotografiert hat sie noch niemand so.
+
+PLANETEN ANDERER STERNE
+NASA Exoplanet Archive. Größe und Form der Bahnen sind gemessen. Wie die Bahn am Himmel gedreht ist, weiß man nicht, das ist angenommen. Wo die Neigung fehlt, sind 60 Grad angenommen.
+
+MILCHSTRASSE
+Karte: NASA/JPL-Caltech/ESO/R. Hurt (CC BY 4.0). Von außen fotografiert hat die Milchstraße noch niemand, die Karte ist eine Zeichnung nach Messdaten.
+Spiralarm-Marker: Reid et al. 2019, WISE-Katalog der HII-Regionen (Anderson et al. 2014), Cepheiden (Skowron et al. 2019).
+Die einzelnen Glitzersterne der Scheibe sind zufällig verteilt, aber dort dicht, wo die Karte hell ist. Aus der Nähe kommen berechnete Wolken dazu.
+Sterne um Sagittarius A*: Bahnen nach Gillessen et al. 2017.
+Schwarze Löcher: Größe echt, Lichtablenkung nach Einstein berechnet (ohne Drehung), Aussehen der Gasscheibe angenommen.
+Oortsche Wolke: noch nie direkt beobachtet, Verteilung nach gängigen Modellen.
+
+GALAXIEN
+Local Volume Database (Pace 2024), 2MASS Redshift Survey (Huchra et al. 2012), Cosmicflows-4 (Tully et al. 2023), Galaxiengruppen (Tully 2015).
+SDSS DR18 (Almeida et al. 2023), 2dFGRS (Colless et al. 2003), Quasare: Quaia (Storey-Fisher et al. 2024, CC BY 4.0).
+Jeder Punkt ist eine echte Galaxie oder ein echter Quasar. Leere Keile sind Gebiete, die noch nicht vermessen wurden oder hinter der Milchstraße liegen.
+Entfernungen sind mitbewegte Entfernungen (Planck 2018).
+Hintergrundstrahlung: Planck 2018 SMICA, ESA und Planck Collaboration.
+Funding for the Sloan Digital Sky Survey has been provided by the Alfred P. Sloan Foundation, the Heising-Simons Foundation, the National Science Foundation, and the Participating Institutions. www.sdss.org
+
+BILDER VON NEBELN, STERNHAUFEN UND GALAXIEN
+Echte Aufnahmen von Teleskopen (CC BY 4.0: https://creativecommons.org/licenses/by/4.0/).
+Änderungen: zugeschnitten, nach Norden gedreht, Ränder ausgeblendet, Himmelshintergrund abgezogen, Farben teilweise angepasst. Schräg liegende Spiralgalaxien sind entzerrt, damit man sie von allen Seiten sehen kann, ihre Dicke ist angenommen.
+Viele Bilder zeigen Licht, das das Auge nicht oder anders sieht. Mit bloßem Auge wären fast alle Nebel grau und sehr blass.
+Nebel sind flache Bilder, die sich zum Betrachter drehen, weil ihre genaue Form in der Tiefe nicht bekannt ist.
+Andromedagalaxie (M31): DSS2: NASA/STScI, Farbkomposit CDS Straßburg; UV: NASA/JPL-Caltech/GALEX
+Dreiecksgalaxie (M33): ESO (CC BY 4.0)
+Whirlpool-Galaxie (M51): NASA, ESA, S. Beckwith (STScI), and The Hubble Heritage Team (STScI/AURA) (CC BY 4.0)
+Bodes Galaxie (M81): NASA, ESA and the Hubble Heritage Team (STScI/AURA). Acknowledgment: A. Zezas and J. Huchra (Harvard-Smithsonian Center for Astrophysics) (CC BY 4.0)
+Feuerradgalaxie (M101): T.A. Rector (University of Alaska Anchorage) and H. Schweiker (WIYN and NOIRLab/NSF/AURA) (CC BY 4.0)
+Südliche Feuerradgalaxie (M83): ESO (CC BY 4.0)
+Sculptor-Galaxie (NGC 253): ESO/J. Emerson/VISTA. Acknowledgment: Cambridge Astronomical Survey Unit (CC BY 4.0)
+Balkenspirale NGC 1300: NASA, ESA, and The Hubble Heritage Team (STScI/AURA) (CC BY 4.0)
+Große Balkenspirale (NGC 1365): Dark Energy Survey/DOE/FNAL/DECam/CTIO/NOIRLab/NSF/AURA. Image processing: Travis Rector (University of Alaska Anchorage/NSF NOIRLab), Jen Miller (Gemini Observatory/NSF NOIRLab), Mahdi Zamani & Davide de Martin (NSF NOIRLab) (CC BY 4.0)
+Feuerwerksgalaxie (NGC 6946): KPNO/NOIRLab/NSF/AURA/T.A. Rector (University of Alaska Anchorage)/H. Schweiker (WIYN) (CC BY 4.0)
+Schwarzaugengalaxie (M64): NOIRLab/NSF/AURA (CC BY 4.0)
+Große Magellansche Wolke: CTIO/NOIRLab/NSF/AURA/SMASH/D. Nidever (Montana State University) Acknowledgment: Image processing: Travis Rector (University of Alaska Anchorage), Mahdi Zamani & Davide de Martin (CC BY 4.0)
+Kleine Magellansche Wolke: CTIO/NOIRLab/NSF/AURA/SMASH/D. Nidever (Montana State University) Acknowledgment: Image processing: Travis Rector (University of Alaska Anchorage), Mahdi Zamani & Davide de Martin (CC BY 4.0)
+Sombrerogalaxie (M104): NASA/ESA and The Hubble Heritage Team (STScI/AURA) (CC BY 4.0)
+M87 mit Jet: NASA, ESA, A. Lessing (Stanford University), E. Baltz (Stanford University), M. Shara (AMNH), J. DePasquale (STScI) (CC BY 4.0)
+Centaurus A (NGC 5128): ESO (CC BY 4.0)
+Zigarrengalaxie (M82): NASA, ESA and the Hubble Heritage Team (STScI/AURA). Acknowledgment: J. Gallagher (University of Wisconsin), M. Mountain (STScI) and P. Puxley (NSF) (CC BY 4.0)
+Antennengalaxien (NGC 4038/4039): ESA/Hubble & NASA (CC BY 4.0)
+Hoags Objekt: NASA/ESA and The Hubble Heritage Team (STScI/AURA) (CC BY 4.0)
+Stephans Quintett: NASA, ESA, CSA, and STScI (CC BY 4.0)
+Nadelgalaxie (NGC 4565): DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL) via CDS hips2fits
+NGC 891: KPNO/NOIRLab/NSF/AURA Acknowledgments: PI: M.T. Patterson (New Mexico State University). Image processing: Travis Rector (University of Alaska Anchorage), Mahdi Zamani & Davide de Martin (CC BY 4.0)
+Orionnebel (M42): NASA, ESA, M. Robberto ( Space Telescope Science Institute/ESA) and the Hubble Space Telescope Orion Treasury Project Team (CC BY 4.0)
+Pferdekopfnebel (IC 434): T.A.Rector (NOIRLab/NSF/AURA) and Hubble Heritage Team (STScI/AURA/NASA) (CC BY 4.0)
+Adlernebel (M16): ESO (CC BY 4.0)
+Carinanebel: ESO. Acknowledgement: VPHAS+ Consortium/Cambridge Astronomical Survey Unit (CC BY 4.0)
+Krebsnebel (M1): NASA, ESA and Allison Loll/Jeff Hester (Arizona State University). Acknowledgement: Davide De Martin (ESA/Hubble) (CC BY 4.0)
+Ringnebel (M57): NASA, ESA, and C. Robert O’Dell (Vanderbilt University) (CC BY 4.0)
+Helixnebel (NGC 7293): ESO (CC BY 4.0)
+Katzenaugennebel (NGC 6543): ESA, NASA, HEIC and The Hubble Heritage Team (STScI/AURA) (CC BY 4.0)
+Hantelnebel (M27): T.A. Rector (University of Alaska Anchorage) and H. Schweiker (WIYN and NOIRLab/NSF/AURA) (CC BY 4.0)
+Lagunennebel (M8): ESO (CC BY 4.0)
+Trifidnebel (M20): NSF–DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA (CC BY 4.0)
+Rosettennebel: CTIO/NOIRLab/DOE/NSF/AURA. Image Processing: T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), D. de Martin & M. Zamani (NSF NOIRLab) (CC BY 4.0)
+Nordamerikanebel (NGC 7000): KPNO/NOIRLab/NSF/AURA/Adam Block (CC BY 4.0)
+Cirrusnebel (Schleiernebel): T.A. Rector (University of Alaska Anchorage) and WIYN/NOIRLab/NSF/AURA (CC BY 4.0)
+Tarantelnebel (in der LMC): ESO/R. Fosbury (ST-ECF) (CC BY 4.0)
+Schmetterlingsnebel (NGC 6302): NASA, ESA and the Hubble SM4 ERO Team (CC BY 4.0)
+Blasennebel (NGC 7635): NASA, ESA, Hubble Heritage Team (CC BY 4.0)
+Cassiopeia A: NASA, ESA, CSA, STScI, D. Milisavljevic (Purdue University), T. Temim (Princeton University), I. De Looze (University of Gent) (CC BY 4.0), via CDS hips2fits
+Plejaden (M45): DSS2: NASA/STScI, Farbkomposit CDS Straßburg
+Omega Centauri: ESO (CC BY 4.0)
+Kugelsternhaufen M13: T.A. Rector (University of Alaska Anchorage) and H. Schweiker (WIYN and NOIRLab/NSF/AURA) (CC BY 4.0)
+47 Tucanae: ESO/M.-R. Cioni/VISTA Magellanic Cloud survey. Acknowledgment: Cambridge Astronomical Survey Unit (CC BY 4.0)
+Eta Carinae (Homunkulus): NASA, ESA, N. Smith (University of Arizona, Tucson), and J. Morse (BoldlyGo Institute, New York) (CC BY 4.0)
+Doppelhaufen h und Chi Persei: N.A.Sharp/NOIRLab/NSF/AURA (CC BY 4.0)
+
+RAUMSONDEN
+Positionen: JPL Horizons, Stand 22.12.2026, mit konstantem Tempo fortgeschrieben.
+
+Positionen: astronomy-engine von Don Cross (MIT), Rotationsdaten der IAU (WGCCRE 2015).
+Schrift: Hanken Grotesk (SIL Open Font License).
